@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alphin Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?display=swap&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SCROLL PROGRESS -->
+<div id="progress-bar" style="width:0%"></div>
+
+<!-- BG CANVAS -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- ORBS -->
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+<div class="orb orb3"></div>
+
+<!-- CONTENT -->
+<div class="content">
+
+  <!-- HEADER -->
+  <header class="hdr" id="hdr">
+    <div class="logo">
+      <div class="logo-icon">
+        <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Coin Edge/Thickness (Bottom lip) -->
+          <path d="M4 16C4 21 9.37 25 16 25C22.63 25 28 21 28 16V19C28 24 22.63 28 16 28C9.37 28 4 24 4 19V16Z" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+          <!-- Coin Face Ellipse -->
+          <ellipse cx="16" cy="16" rx="12" ry="9" fill="rgba(255,255,255,0.18)" stroke="white" stroke-width="1.8"/>
+          <!-- Inner face detail -->
+          <ellipse cx="16" cy="16" rx="9" ry="6.5" stroke="white" stroke-width="0.8" stroke-dasharray="2 1" opacity="0.6"/>
+          <!-- Rupee Symbol in perspective -->
+          <path d="M13 13.5H19" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13 15.5H17.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M14.5 13.5C16.5 13.5 18 12.7 18 11.5C18 10.3 16.5 9.5 14.5 9.5H18" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M15.5 15.5L18.5 20.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      Alphin Media
+    </div>
+    <a class="hdr-cta" href="https://superprofile.bio/vp/V1w9BEgd?checkout=true">
+      <span>Join Now</span>
+    </a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="glitch-badge">
+      <div class="badge-avatars">
+        <div class="ba ba1" id="bav1">A</div>
+        <div class="ba ba2" id="bav2">M</div>
+        <div class="ba ba3" id="bav3">R</div>
+        <div class="ba ba4" id="bav4">S</div>
+      </div>
+      <div class="active-dot"></div>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line"><span class="grad-text">Insta Tech</span></span>
+      <span class="line">University</span>
+    </h1>
+
+
+
+
+    <div class="product-card">
+      <div class="card-inner">
+        <div class="product-visual" style="padding:0;overflow:hidden;border-radius:14px 14px 0 0;">
+          <img src="images/hero_insta_tech.jpg" alt="Insta Tech University" style="width:100%;display:block;border-radius:14px;"/>
+        </div>
+        <div class="card-bullets">
+          <div class="cb-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> EARN MONEY THROUGH INSTAGRAM</div>
+          <div class="cb-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg> HOW TO GROW A TECH PAGE ON INSTAGRAM</div>
+          <div class="cb-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2C13 2 14.5 6.5 12 9.5c-1.5 1.8-4 2-4 2s1.5-3.5-.5-5.5C7 7.5 5 10.5 5 13a7 7 0 0014 0c0-4.5-4-7-6-11z"/></svg> VIRAL SECRETS</div>
+          <div class="cb-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg> NO REFUND AFTER PURCHASE</div>
+          <div class="cb-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg> ONLY FOR LIMITED MEMBERS</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricing-block" id="join">
+      <span class="price-old">₹699</span>
+      <span class="price-new">₹99</span>
+      <span class="savings-pill">86% OFF</span>
+    </div>
+
+    <a class="cta-btn" href="https://superprofile.bio/vp/V1w9BEgd?checkout=true">
+      <span>Join Now <span class="arrow">→</span></span>
+    </a>
+    <p class="cta-note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-right:5px;flex-shrink:0;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>Secure Payment &nbsp;·&nbsp;<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-right:5px;margin-left:8px;flex-shrink:0;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Instant Access After Payment</p>
+
+
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-row" id="stats-row">
+    <div class="stat-card" data-delay="0">
+      <span class="stat-num" data-count="1000">0</span>
+      <div class="stat-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="9" cy="7" r="3.5" stroke="#22c55e" stroke-width="1.8"/>
+          <circle cx="17" cy="8" r="2.5" stroke="#22c55e" stroke-width="1.6" opacity="0.7"/>
+          <path d="M2 19c0-3.314 3.134-6 7-6s7 2.686 7 6" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M17 13c2.209 0 4 1.567 4 3.5" stroke="#22c55e" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+        </svg>
+      </div>
+      <span class="stat-label">Students</span>
+    </div>
+    <div class="stat-card" data-delay="100">
+      <span class="stat-num" id="rating-stat">4.8</span>
+      <div class="rating-stars" id="rating-stars">
+        <span class="rstar"><svg width="13" height="13" viewBox="0 0 24 24" fill="#22c55e" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="rstar"><svg width="13" height="13" viewBox="0 0 24 24" fill="#22c55e" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="rstar"><svg width="13" height="13" viewBox="0 0 24 24" fill="#22c55e" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="rstar"><svg width="13" height="13" viewBox="0 0 24 24" fill="#22c55e" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="rstar"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="halfGreen" x1="0" x2="1" y1="0" y2="0"><stop offset="70%" stop-color="#22c55e"/><stop offset="70%" stop-color="transparent"/></linearGradient></defs><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="url(#halfGreen)"/></svg></span>
+      </div>
+      <span class="stat-label">Average Rating</span>
+    </div>
+
+  </div>
+
+
+
+  <div class="divider"></div>
+
+  <!-- REAL PROOF SECTION -->
+  <div class="proof-sec">
+    <div class="proof-badge"><span class="proof-badge-star">★</span> Student Results</div>
+    <div class="proof-heading">Real Proof,<br><span class="hl">Real Results</span></div>
+
+    <div class="proof-strip-wrap">
+      <button class="strip-nav-btn strip-prev" onclick="scrollStrip(-1)" aria-label="Previous">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M19 12H5M5 12L11 6M5 12L11 18" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    <div class="proof-strip" id="proofStrip">
+      <div class="proof-thumb" onclick="openLightbox(0)">
+        <img src="images/proof_1.jpg" alt="Student result 1"/>
+      </div>
+      <div class="proof-thumb" onclick="openLightbox(1)">
+        <img src="images/proof_2.jpg" alt="Student result 2"/>
+      </div>
+      <div class="proof-thumb" onclick="openLightbox(2)">
+        <img src="images/proof_3.jpg" alt="Student result 3"/>
+      </div>
+      <div class="proof-thumb" onclick="openLightbox(3)">
+        <img src="images/proof_4.jpg" alt="Student result 4"/>
+      </div>
+      <div class="proof-thumb" onclick="openLightbox(4)">
+        <img src="images/proof_5.jpg" alt="Student result 5"/>
+      </div>
+    </div>
+      <button class="strip-nav-btn strip-next" onclick="scrollStrip(1)" aria-label="Next">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="proof-lightbox" id="proofLightbox" onclick="closeLightboxOutside(event)">
+    <div class="lb-img-wrap">
+      <div class="lb-close" onclick="closeLightbox()">✕</div>
+      <img id="lbImg" src="" alt="Student result"/>
+    </div>
+    <div class="lb-arrows">
+      <div class="lb-arr" onclick="lbMove(-1)">&#8592;</div>
+      <div class="lb-counter" id="lbCounter">1 / 5</div>
+      <div class="lb-arr" onclick="lbMove(1)">&#8594;</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- WHAT YOU GET -->
+  <div class="sec">
+    <div class="sec-title" data-reveal>What You <span class="hl">Get</span></div>
+    <div class="sec-sub" data-reveal>Everything inside Insta Tech University — built for results</div>
+    <div class="feat-list">
+      <div class="feat-row" data-slide>
+        <div class="feat-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v2m0 8v2m-3-5c0 1.1.9 2 2 2h2a2 2 0 000-4h-2a2 2 0 010-4h2a2 2 0 012 2"/></svg></div>
+        <div>
+          <div class="feat-txt">Earn Money Through Instagram</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:3px;">Proven methods to generate real income using Instagram as your platform</div>
+        </div>
+      </div>
+      <div class="feat-row" data-slide style="transition-delay:.1s">
+        <div class="feat-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+        <div>
+          <div class="feat-txt">How to Grow a Tech Page on Instagram</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:3px;">Step-by-step strategy to build a profitable tech niche page from scratch</div>
+        </div>
+      </div>
+      <div class="feat-row" data-slide style="transition-delay:.2s">
+        <div class="feat-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2C13 2 14.5 6.5 12 9.5c-1.5 1.8-4 2-4 2s1.5-3.5-.5-5.5C7 7.5 5 10.5 5 13a7 7 0 0014 0c0-4.5-4-7-6-11z"/></svg></div>
+        <div>
+          <div class="feat-txt">Viral Secrets</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:3px;">The exact content formulas that make your posts reach thousands organically</div>
+        </div>
+      </div>
+      <div class="feat-row" data-slide style="transition-delay:.3s">
+        <div class="feat-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C12 2 17 6 17 12H7C7 6 12 2 12 2z"/><path d="M7 12l-3 6h16l-3-6"/><line x1="12" y1="12" x2="12" y2="18"/></svg></div>
+        <div>
+          <div class="feat-txt">The Way to Escape the Matrix</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:3px;">Build financial freedom and break free from the 9-to-5 with digital products</div>
+        </div>
+      </div>
+      <div class="feat-row" data-slide style="transition-delay:.4s">
+        <div class="feat-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 3"/><path d="M9 3h6M12 3v2"/></svg></div>
+        <div>
+          <div class="feat-txt">Only 30 Minutes a Day</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:3px;">A system designed to run efficiently — works alongside school, college, or a full-time job</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- FAQ -->
+  <div class="sec">
+    <div class="sec-title" data-reveal><span class="hl">FAQ</span></div>
+    <div class="sec-sub" data-reveal>Got questions? We've got answers.</div>
+    <div class="faq-list">
+      <div class="faq-item" data-slide>
+        <div class="faq-q" onclick="toggleFaq(this)">
+          I don't have experience — can I still start?
+          <div class="faq-plus">+</div>
+        </div>
+        <div class="faq-body"><div class="faq-inner">Yes! This is built for complete beginners. We start from zero — niche selection, Canva product creation, account setup, and first sale. No prior experience needed.</div></div>
+      </div>
+      <div class="faq-item" data-slide style="transition-delay:.08s">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          I'm under 18 — can I join? How much time daily?
+          <div class="faq-plus">+</div>
+        </div>
+        <div class="faq-body"><div class="faq-inner">Anyone can join! You only need 30–60 minutes daily. Designed to work alongside school, college, or a full-time job.</div></div>
+      </div>
+      <div class="faq-item" data-slide style="transition-delay:.16s">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Do I need a big following to start selling?
+          <div class="faq-plus">+</div>
+        </div>
+        <div class="faq-body"><div class="faq-inner">Not at all. Many students made their first sale with under 500 followers using Comment Automation and our exact content strategy.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- FOUNDER -->
+  <div class="sec">
+    <div class="sec-title" data-reveal>Meet the <span class="hl">Founder</span></div>
+    <div class="founder-card" data-founder>
+      <div class="founder-top">
+        <div class="founder-av" style="background:none;width:64px;height:64px;border-radius:50%;overflow:hidden;border:2px solid rgba(124,58,237,0.5);box-shadow:0 0 18px rgba(124,58,237,0.4);flex-shrink:0;">
+          <img src="images/founder_avatar.jpg" alt="Alphin Jessan" style="width:100%;height:100%;object-fit:cover;object-position:top;"/>
+        </div>
+        <div>
+          <div class="founder-name">Alphin Jessan</div>
+          <div class="founder-role">Founder, Alphin Media</div>
+        </div>
+      </div>
+      <div class="founder-bio">
+        I'm Alphin and I have been selling digital products for the past 2 years and I have 4 years of experience in the Content Creation space. Helped multiple creators hit 100k and make a living out of digital products.
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER CTA -->
+  <div class="footer-cta">
+    <h2>Ready to Get Your<br><span class="grad-text">First Sale?</span></h2>
+    <p>Join hundreds of creators already earning with Insta Tech University</p>
+    <div class="footer-price">
+      <span style="color:var(--muted);text-decoration:line-through;font-size:20px;margin-right:10px;">₹699</span>
+      <span style="font-family:'Outfit','Plus Jakarta Sans',-apple-system,sans-serif;font-weight:800;font-size:46px;background:linear-gradient(135deg,var(--p2),var(--pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">₹99</span>
+      <span class="savings-pill">86% OFF</span>
+    </div>
+    <a class="cta-btn" style="max-width:320px;" href="https://superprofile.bio/vp/V1w9BEgd?checkout=true">
+      <span>Join Now — Limited Slots <span class="arrow">→</span></span>
+    </a>
+    <p style="color:var(--muted);font-size:12px;margin-top:16px;position:relative;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-right:4px;flex-shrink:0;"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Instant Access</p>
+  </div>
+
+  <footer>© 2026 Insta Tech University. All rights reserved.</footer>
+
+  <!-- BUYER POPUP -->
+  <div id="buyer-popup">
+    <div class="bp-avatar" id="bp-avatar">A</div>
+    <div class="bp-text">
+      <div class="bp-name" id="bp-name">Arjun Nair</div>
+      <div class="bp-place" id="bp-place">📍 Kochi, Kerala</div>
+      <div class="bp-action">joined <b>Insta Tech University</b></div>
+    </div>
+    <div class="bp-time" id="bp-time">2 min ago</div>
+    <div class="bp-close" onclick="closeBuyerPopup()">✕</div>
+  </div>
+
+</div><!-- end .content -->
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
+
+
